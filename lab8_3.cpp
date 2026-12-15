@@ -2,7 +2,19 @@
 using namespace std;
 
 char before(char x){
-	//Write your function definition here
+	char result;
+ 
+ if(x >= 65 && x <= 90){
+    result = x-1;
+    if(result < 65){
+       result = result + 26;
+       return result;
+    }else{
+       return result;
+    }
+  }else{
+     return '0';
+  }
 }
 
 int main(){
